@@ -5,7 +5,7 @@ The pipeline extracts playlist data from Spotify, stores raw JSON data in Amazon
 ## Architecture
 <img width="1907" height="1077" alt="image" src="https://github.com/user-attachments/assets/9a7c4b95-2ef2-4b98-b828-6812dbe1822c" />
 
-Workflow
+## Workflow
 <img width="291" height="481" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/6c2c0165-a6dc-4a1b-ad0c-cab17f116275" />
 
 ## AWS Services Used
